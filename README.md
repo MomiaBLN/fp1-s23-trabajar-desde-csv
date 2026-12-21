@@ -15,6 +15,7 @@ En la sesión 22 escribimos nuestras partidas en un CSV. Hoy el archivo no lo es
 | `paso-4-cargar` | **Comportamiento I:** leer, validar y descartar sin caerse | Actividad 1 |
 | `paso-5-preguntas` | **Comportamiento II:** récord, partidas de Zoe y media | Actividad 2 |
 | `paso-6-cuanto-cuesta` | ¿Leer del disco en cada pregunta o cargar una vez? | Actividad 3 |
+| `paso-7-base-de-datos` | **Sesión 24:** las mismas partidas en una base de datos SQLite y las preguntas en SQL | Sesión 24 |
 | `extra-mas-preguntas` | Quién juega más y top 5 alineado (si sobra tiempo) | Margen |
 
 Lo que hay que hacer en cada paso está en **`PASO.md`**.
